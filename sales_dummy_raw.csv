@@ -1,0 +1,304 @@
+Order_ID,Order_Date,Product,Category,Region,Quantity,Unit_Price,Sales
+ORD1001,2025-04-17,Headphones,Accessories,West,4.0,2725.36,10901.43
+ORD1002,2025-08-03,Keyboard,Accessories,East,5.0,1676.17,8380.83
+ORD1003,2025-06-01,Tablet,Electronics,East,5.0,18364.01,91820.07
+ORD1004,2025-10-21,Mouse,Accessories,South,5.0,984.58,4922.92
+ORD1005,2025-11-10,Printer,Office Equipment,South,4.0,11240.17,44960.68
+ORD1006,2025-02-28,Keyboard,Accessories,East,4.0,1628.3,6513.21
+ORD1007,2025-09-28,Mobile,Electronics,South,4.0,27368.78,109475.11
+ORD1008,2025-09-01,Mouse,Accessories,West,3.0,878.84,2636.53
+ORD1009,2025-05-15,Laptop,Electronics,North,3.0,58959.34,176878.03
+ORD1010,2025-11-12,Laptop,Electronics,South,2.0,59937.74,119875.48
+ORD1011,2025-02-22,Mobile,Electronics,South,2.0,24023.07,48046.14
+ORD1012,2025-09-21,Monitor,Electronics,East,4.0,14820.46,59281.83
+ORD1013,2025-12-26,Tablet,Electronics,,1.0,17131.61,17131.61
+ORD1014,2025-07-10,Mobile,Electronics,South,2.0,25338.5,50677.0
+ORD1015,2025-09-27,Mobile,Electronics,East,4.0,27197.49,108789.98
+ORD1016,2025-10-23,Printer,Office Equipment,North,4.0,10908.55,43634.18
+ORD1017,2025-02-22,Printer,Office Equipment,West,5.0,11451.24,57256.19
+ORD1018,2025-02-10,Mobile,Electronics,North,1.0,23904.67,23904.67
+ORD1019,2025-11-23,Headphones,Accessories,North,5.0,2287.28,11436.38
+ORD1020,2025-03-04,Printer,Office Equipment,East,1.0,11276.92,11276.92
+ORD1021,2025-10-16,Tablet,Electronics,East,1.0,18760.83,18760.83
+ORD1022,2025-02-10,Keyboard,Accessories,West,2.0,1749.05,3498.1
+ORD1023,2025-02-02,Headphones,Accessories,West,1.0,2561.65,2561.65
+ORD1024,2025-12-26,Headphones,Accessories,South,5.0,2614.8,13074.02
+ORD1025,2025-04-11,Tablet,Electronics,East,3.0,17899.97,53699.92
+ORD1026,2025-08-06,Mouse,Accessories,East,3.0,946.94,2840.82
+ORD1027,2025-01-15,Headphones,Accessories,South,3.0,2511.37,7534.1
+ORD1028,2025-03-04,Mobile,Electronics,West,4.0,23039.46,92157.83
+ORD1029,2025-04-06,Headphones,Accessories,West,1.0,2407.18,2407.18
+ORD1030,2025-08-25,Mouse,Accessories,East,5.0,854.87,4274.36
+ORD1031,2025-06-09,Tablet,Electronics,East,5.0,17023.67,85118.37
+ORD1032,2025-03-07,Tablet,Electronics,South,3.0,16780.4,50341.19
+ORD1033,2025-10-11,Keyboard,Accessories,West,1.0,1657.98,1657.98
+ORD1034,2025-11-27,Monitor,Electronics,West,4.0,14749.53,58998.12
+ORD1035,2025-07-09,Mobile,Electronics,North,4.0,24281.49,97125.96
+ORD1036,2025-05-01,Laptop,Electronics,West,1.0,56624.59,56624.59
+ORD1037,2025-07-17,Keyboard,Accessories,West,1.0,1729.72,1729.72
+ORD1038,2025-08-13,,Electronics,East,1.0,17945.39,17945.39
+ORD1039,2025-11-11,Mobile,Electronics,South,4.0,23720.63,94882.51
+ORD1040,2025-11-14,Printer,Office Equipment,North,1.0,11769.21,11769.21
+ORD1041,2025-10-22,Mobile,Electronics,South,4.0,23734.38,94937.52
+ORD1042,2025-03-22,Tablet,Electronics,East,1.0,16733.11,16733.11
+ORD1043,2025-02-23,Laptop,Electronics,East,2.0,55029.47,110058.94
+ORD1044,2025-05-06,Keyboard,Accessories,South,1.0,1848.37,1848.37
+ORD1045,2025-07-17,Keyboard,Accessories,West,4.0,1781.2,7124.81
+ORD1046,2025-07-03,Headphones,Accessories,East,4.0,2290.43,9161.71
+ORD1047,2025-07-17,Laptop,Electronics,South,5.0,56455.36,282276.82
+ORD1048,2025-07-06,Tablet,Electronics,South,1.0,16742.58,16742.58
+ORD1049,2025-09-09,Printer,Office Equipment,East,5.0,12860.06,64300.31
+ORD1050,2025-05-27,Monitor,Electronics,West,3.0,15633.45,46900.35
+ORD1051,2025-05-08,Printer,Office Equipment,East,4.0,13057.26,52229.02
+ORD1052,2025-05-31,Mobile,Electronics,East,1.0,25878.45,25878.45
+ORD1053,2025-09-09,Mouse,Accessories,West,2.0,856.43,1712.86
+ORD1054,2025-01-02,Mobile,Electronics,North,1.0,25083.18,25083.18
+ORD1055,2025-06-09,Printer,Office Equipment,East,4.0,12139.9,48559.62
+ORD1056,2025-05-27,Headphones,Accessories,West,1.0,2389.44,2389.44
+ORD1057,2025-02-23,Printer,Office Equipment,West,3.0,12855.18,38565.53
+ORD1058,2025-04-14,Laptop,Electronics,West,4.0,50425.54,201702.16
+ORD1059,2025-04-09,Mouse,Accessories,North,3.0,877.01,2631.03
+ORD1060,2025-12-04,Keyboard,Accessories,South,2.0,1677.89,3355.78
+ORD1061,2025-06-18,Mouse,Accessories,West,3.0,927.35,2782.06
+ORD1062,2025-10-04,Laptop,Electronics,West,4.0,52109.74,208438.96
+ORD1063,2025-02-02,Monitor,Electronics,West,3.0,15472.84,46418.52
+ORD1064,2025-01-22,Monitor,Electronics,South,3.0,14603.15,43809.44
+ORD1065,2025-09-21,Mouse,Accessories,East,,897.61,4488.07
+ORD1066,2025-04-07,Tablet,Electronics,West,2.0,17460.28,34920.56
+ORD1067,2025-11-13,Headphones,Accessories,West,1.0,2347.62,2347.62
+ORD1068,2025-02-18,Tablet,Electronics,West,4.0,16287.54,65150.15
+ORD1069,2025-02-15,Laptop,Electronics,North,4.0,59845.04,239380.18
+ORD1070,2025-02-06,Mouse,Accessories,West,3.0,944.59,2833.77
+ORD1071,2025-04-05,Keyboard,Accessories,East,1.0,1819.0,1819.0
+ORD1072,2025-09-10,Monitor,Electronics,North,1.0,13726.04,13726.04
+ORD1073,2025-05-08,Printer,Office Equipment,South,1.0,11560.61,11560.61
+ORD1074,2025-02-27,Laptop,Electronics,East,2.0,59797.7,119595.41
+ORD1075,2025-12-08,Printer,Office Equipment,East,2.0,12276.02,24552.03
+ORD1076,2025-09-30,Mobile,Electronics,West,3.0,23976.45,71929.36
+ORD1077,2025-06-25,Laptop,Electronics,East,1.0,57227.32,57227.32
+ORD1078,2025-12-21,Keyboard,Accessories,South,2.0,1911.37,3822.74
+ORD1079,2025-11-09,Laptop,Electronics,West,5.0,50397.54,251987.68
+ORD1080,2025-05-22,Keyboard,Accessories,West,4.0,1853.99,7415.95
+ORD1081,2025-10-15,Tablet,Electronics,East,4.0,18283.91,73135.65
+ORD1082,2025-03-04,Headphones,Accessories,South,3.0,2482.8,7448.4
+ORD1083,2025-11-01,Keyboard,Accessories,West,2.0,1929.75,3859.49
+ORD1084,2025-09-21,Mobile,Electronics,North,3.0,23135.3,69405.91
+ORD1085,2025-04-13,Monitor,Electronics,West,4.0,16395.76,65583.02
+ORD1086,2025-12-16,Mouse,Accessories,East,5.0,844.99,4224.94
+ORD1087,2025-05-04,Tablet,Electronics,South,4.0,16677.88,66711.53
+ORD1088,2025-11-15,Mouse,Accessories,East,3.0,953.13,2859.4
+ORD1089,2025-08-17,Monitor,Electronics,South,2.0,13735.37,27470.74
+ORD1090,2025-05-09,Keyboard,Accessories,South,1.0,1867.86,1867.86
+ORD1091,2025-04-06,Mobile,Electronics,South,1.0,24711.76,24711.76
+ORD1092,2025-09-29,Mouse,Accessories,North,1.0,,928.84
+ORD1093,2025-09-04,Headphones,Accessories,East,5.0,2555.86,12779.3
+ORD1094,2025-03-27,Monitor,Electronics,North,2.0,14567.92,29135.84
+ORD1095,2025-04-04,Keyboard,Accessories,South,4.0,1636.56,6546.24
+ORD1096,2025-08-06,Mouse,Accessories,South,4.0,841.56,3366.24
+ORD1097,2025-10-16,Printer,Office Equipment,South,5.0,11936.33,59681.66
+ORD1098,2025-01-10,Mouse,Accessories,South,5.0,881.73,4408.65
+ORD1099,2025-08-11,Keyboard,Accessories,South,4.0,1636.31,6545.24
+ORD1100,2025-09-14,Mobile,Electronics,West,3.0,25015.68,75047.04
+ORD1101,2025-10-07,Keyboard,Accessories,West,5.0,1678.66,8393.28
+ORD1102,2025-06-09,Headphones,Accessories,East,2.0,2263.26,4526.51
+ORD1103,2025-02-02,Monitor,Electronics,North,4.0,14664.51,58658.04
+ORD1104,2025-09-25,Keyboard,Accessories,East,3.0,1915.43,5746.29
+ORD1105,2025-02-12,Laptop,Electronics,West,1.0,56666.33,56666.33
+ORD1106,2025-10-29,Keyboard,Accessories,South,5.0,1697.25,8486.26
+ORD1107,2025-08-03,Keyboard,Accessories,North,3.0,1842.57,5527.71
+ORD1108,2025-03-31,Mobile,Electronics,South,5.0,26724.38,133621.88
+ORD1109,2025-07-15,Mobile,Electronics,South,3.0,23909.27,71727.82
+ORD1110,2025-08-05,Keyboard,Accessories,North,2.0,1846.42,3692.84
+ORD1111,2025-12-23,Keyboard,Accessories,North,1.0,1817.27,1817.27
+ORD1112,2025-02-05,Printer,Office Equipment,South,3.0,13177.21,39531.64
+ORD1113,2025-07-02,Laptop,Electronics,North,5.0,52124.57,260622.83
+ORD1114,2025-10-13,Headphones,Accessories,North,1.0,2369.12,2369.12
+ORD1115,2025-12-08,Laptop,Electronics,North,4.0,58591.03,234364.13
+ORD1116,2025-08-21,Tablet,Electronics,East,3.0,17601.13,52803.38
+ORD1117,2025-07-25,Monitor,Electronics,East,1.0,14457.94,14457.94
+ORD1118,2025-05-24,Printer,Office Equipment,North,4.0,12176.25,48705.0
+ORD1119,2025-02-22,Keyboard,Accessories,East,3.0,1836.88,5510.64
+ORD1120,2025-06-30,Printer,Office Equipment,South,1.0,11072.32,11072.32
+ORD1121,2025-08-03,Mobile,Electronics,North,2.0,24707.65,49415.31
+ORD1122,2025-03-17,Tablet,Electronics,North,3.0,16621.44,49864.32
+ORD1123,2025-09-10,Mobile,Electronics,South,2.0,25591.09,51182.18
+ORD1124,2025-10-10,Headphones,Accessories,South,5.0,2361.29,11806.44
+ORD1125,2025-12-05,Mobile,Electronics,West,5.0,25066.63,125333.15
+ORD1126,2025-05-25,Printer,Office Equipment,East,5.0,11689.54,58447.71
+ORD1127,2025-10-19,Headphones,Accessories,South,1.0,2545.94,2545.94
+ORD1128,2025-07-01,Monitor,Electronics,East,3.0,15831.44,47494.32
+ORD1129,2025-02-08,Tablet,Electronics,South,2.0,19462.88,38925.75
+ORD1130,2025-08-08,Tablet,Electronics,South,5.0,16240.87,81204.37
+ORD1131,2025-11-13,Mobile,Electronics,East,4.0,23094.09,92376.36
+ORD1132,2025-12-14,Laptop,Electronics,South,1.0,56991.43,56991.43
+ORD1133,2025-11-08,Laptop,Electronics,North,4.0,52642.83,210571.33
+ORD1134,2025-02-13,Mouse,Accessories,North,5.0,983.38,4916.9
+ORD1135,2025-05-29,Printer,Office Equipment,West,5.0,10903.58,54517.92
+ORD1136,2025-08-17,Mouse,Accessories,West,5.0,988.73,4943.67
+ORD1137,2025-02-16,Tablet,Electronics,North,3.0,19689.49,59068.47
+ORD1138,2025-09-16,Laptop,Electronics,West,1.0,56403.14,56403.14
+ORD1139,2025-11-26,Headphones,Accessories,West,1.0,2707.63,2707.63
+ORD1140,2025-01-08,Printer,Office Equipment,South,4.0,11056.21,44224.86
+ORD1141,2025-07-05,Monitor,Electronics,West,4.0,14891.1,59564.38
+ORD1142,2025-02-10,Mobile,Electronics,West,4.0,22888.67,91554.69
+ORD1143,2025-05-25,Printer,Office Equipment,North,3.0,12475.59,37426.76
+ORD1144,2025-08-08,Laptop,Electronics,West,5.0,58451.75,292258.73
+ORD1145,2025-09-10,Keyboard,Accessories,South,5.0,1947.93,9739.67
+ORD1146,,Mobile,Electronics,North,3.0,26128.6,78385.79
+ORD1147,2025-08-30,Mobile,Electronics,East,2.0,27163.64,54327.28
+ORD1148,2025-10-16,Keyboard,Accessories,South,5.0,1629.49,8147.46
+ORD1149,2025-06-26,Laptop,Electronics,East,2.0,60360.04,120720.07
+ORD1150,2025-12-08,Keyboard,Accessories,East,2.0,1757.12,3514.24
+ORD1151,2025-04-08,Tablet,Electronics,North,1.0,19217.98,19217.98
+ORD1152,2025-11-07,Tablet,Electronics,South,1.0,16249.22,16249.22
+ORD1153,2025-05-13,Monitor,Electronics,South,1.0,15103.04,15103.04
+ORD1154,2025-02-22,Tablet,Electronics,North,5.0,18306.54,91532.69
+ORD1155,2025-03-26,Mobile,Electronics,South,2.0,24389.25,48778.51
+ORD1156,2025-07-24,Laptop,Electronics,West,1.0,59994.56,59994.56
+ORD1157,2025-10-15,Mouse,Accessories,South,1.0,930.91,930.91
+ORD1158,2025-04-28,Monitor,Electronics,East,2.0,14994.5,29988.99
+ORD1159,2025-02-23,Tablet,Electronics,West,2.0,19267.85,38535.71
+ORD1160,2025-04-22,Keyboard,Accessories,East,3.0,1765.25,5295.76
+ORD1161,2025-03-07,Headphones,Accessories,East,5.0,2560.15,12800.77
+ORD1162,2025-11-02,Tablet,Electronics,South,4.0,19729.67,78918.66
+ORD1163,2025-11-04,Mobile,Electronics,North,3.0,22955.01,68865.03
+ORD1164,2025-01-30,Mouse,Accessories,East,1.0,951.06,951.06
+ORD1165,2025-10-12,Mobile,Electronics,West,3.0,25988.21,77964.63
+ORD1166,2025-12-06,Mobile,Electronics,West,1.0,24960.58,24960.58
+ORD1167,2025-07-24,Keyboard,Accessories,South,2.0,1843.49,3686.98
+ORD1168,2025-04-21,Tablet,Electronics,North,3.0,17064.52,51193.57
+ORD1169,2025-01-08,Headphones,Accessories,West,3.0,2319.41,6958.24
+ORD1170,2025-07-14,Printer,Office Equipment,West,4.0,11629.6,46518.41
+ORD1171,2025-03-02,Tablet,Electronics,South,3.0,18603.21,55809.62
+ORD1172,2025-04-02,Tablet,Electronics,South,3.0,19158.45,57475.34
+ORD1173,2025-05-13,Keyboard,Accessories,North,5.0,1817.54,9087.69
+ORD1174,2025-03-19,Monitor,Electronics,South,2.0,16182.65,32365.3
+ORD1175,2025-09-06,Keyboard,Accessories,East,3.0,1634.15,4902.46
+ORD1176,2025-03-02,Laptop,Electronics,North,3.0,59629.6,178888.79
+ORD1177,2025-04-23,Mobile,Electronics,East,4.0,26531.01,106124.03
+ORD1178,2025-05-07,Keyboard,Accessories,West,4.0,1695.37,6781.46
+ORD1179,2025-03-19,Mouse,Accessories,West,2.0,946.79,1893.58
+ORD1180,2025-07-06,Mobile,Electronics,West,5.0,22811.71,114058.53
+ORD1181,2025-08-26,Tablet,Electronics,East,3.0,19422.74,58268.23
+ORD1182,2025-10-21,Headphones,Accessories,East,4.0,2303.59,9214.34
+ORD1183,2025-01-28,Tablet,Electronics,South,1.0,18854.66,18854.66
+ORD1184,2025-03-27,Headphones,Accessories,South,1.0,2670.35,2670.35
+ORD1185,2025-01-13,Mouse,Accessories,West,4.0,851.98,3407.92
+ORD1186,2025-08-21,Laptop,Electronics,North,4.0,53406.15,213624.59
+ORD1187,2025-02-03,Mobile,Electronics,East,4.0,25185.53,100742.13
+ORD1188,2025-02-11,Printer,Office Equipment,North,1.0,12154.7,12154.7
+ORD1189,2025-08-14,Keyboard,Accessories,East,4.0,1852.53,7410.12
+ORD1190,2025-08-17,Printer,Office Equipment,North,3.0,13167.64,39502.91
+ORD1191,2025-07-17,Laptop,Electronics,South,5.0,50619.61,253098.04
+ORD1192,2025-11-14,Headphones,Accessories,South,4.0,2675.41,10701.64
+ORD1193,2025-08-31,Headphones,Accessories,East,1.0,2290.12,2290.12
+ORD1194,2025-08-11,Printer,Office Equipment,South,5.0,13157.71,65788.54
+ORD1195,2025-01-04,Mobile,Electronics,East,4.0,27347.35,109389.41
+ORD1196,2025-03-03,Mouse,Accessories,North,1.0,898.33,898.33
+ORD1197,2025-06-22,Mobile,Electronics,West,3.0,25358.06,76074.19
+ORD1198,2025-10-02,Keyboard,Accessories,West,2.0,1736.52,3473.05
+ORD1199,2025-02-16,Laptop,Electronics,North,4.0,52166.51,208666.03
+ORD1200,2025-12-22,Mobile,Electronics,North,5.0,25030.52,125152.6
+ORD1201,2025-06-27,Tablet,Electronics,West,3.0,16386.56,49159.69
+ORD1202,2025-06-21,Mobile,Electronics,South,5.0,22816.87,114084.37
+ORD1203,2025-11-15,Keyboard,Accessories,North,2.0,1651.63,3303.27
+ORD1204,2025-02-07,Laptop,Electronics,East,1.0,50783.66,50783.66
+ORD1205,2025-08-24,Tablet,Electronics,South,1.0,19262.62,19262.62
+ORD1206,2025-05-17,Mouse,Accessories,South,5.0,941.56,4707.78
+ORD1207,2025-10-23,Monitor,Electronics,West,3.0,13699.49,41098.47
+ORD1208,2025-11-24,Mouse,Accessories,East,4.0,961.53,3846.12
+ORD1209,2025-10-13,Laptop,Electronics,East,5.0,51717.9,258589.5
+ORD1210,2025-03-19,Keyboard,Accessories,South,5.0,1913.25,9566.23
+ORD1211,2025-02-11,Mouse,Accessories,North,4.0,866.92,3467.66
+ORD1212,2025-12-19,Mobile,Electronics,East,3.0,25620.51,76861.52
+ORD1213,2025-08-13,Headphones,Accessories,East,1.0,2366.11,2366.11
+ORD1214,2025-04-14,Headphones,Accessories,West,2.0,2521.78,5043.55
+ORD1215,2025-03-08,Tablet,Electronics,East,3.0,17753.5,53260.5
+ORD1216,2025-01-15,Tablet,Electronics,East,2.0,16701.38,33402.76
+ORD1217,2025-08-19,Keyboard,Accessories,East,1.0,1812.05,1812.05
+ORD1218,2025-04-07,Monitor,Electronics,North,5.0,13955.02,69775.12
+ORD1219,2025-09-11,Keyboard,Accessories,West,3.0,1887.82,5663.46
+ORD1220,2025-05-03,Mouse,Accessories,South,2.0,947.24,1894.49
+ORD1221,2025-08-16,Laptop,Electronics,North,5.0,50716.95,253584.75
+ORD1222,2025-06-06,Printer,Office Equipment,West,4.0,11753.49,47013.96
+ORD1223,2025-11-28,Keyboard,Accessories,North,5.0,1702.53,8512.65
+ORD1224,2025-08-31,Mobile,Electronics,West,3.0,25705.74,77117.21
+ORD1225,2025-03-10,Monitor,Electronics,West,2.0,14255.4,28510.79
+ORD1226,2025-05-14,Tablet,Electronics,West,2.0,17433.09,34866.17
+ORD1227,2025-08-06,Headphones,Accessories,North,2.0,2723.64,5447.28
+ORD1228,2025-04-21,Printer,Office Equipment,West,2.0,12267.49,24534.98
+ORD1229,2025-12-22,Monitor,Electronics,West,3.0,16296.35,48889.06
+ORD1230,2025-11-24,Monitor,Electronics,East,5.0,16267.5,81337.49
+ORD1231,2025-02-20,Mobile,Electronics,North,1.0,25381.44,25381.44
+ORD1232,2025-09-14,Mouse,Accessories,South,1.0,976.6,976.6
+ORD1233,2025-07-01,Keyboard,Accessories,East,5.0,1679.59,8397.94
+ORD1234,2025-02-24,Laptop,Electronics,East,1.0,59068.86,59068.86
+ORD1235,2025-11-05,Printer,Office Equipment,North,5.0,11710.33,58551.67
+ORD1236,2025-06-03,Mobile,Electronics,North,4.0,26438.95,105755.8
+ORD1237,2025-03-16,Tablet,Electronics,South,4.0,18134.62,72538.5
+ORD1238,2025-12-13,Mobile,Electronics,North,2.0,24904.18,49808.37
+ORD1239,2025-09-08,Printer,Office Equipment,East,3.0,10878.83,32636.5
+ORD1240,2025-07-17,Mouse,Accessories,North,1.0,899.71,899.71
+ORD1241,2025-03-04,Printer,Office Equipment,East,1.0,11669.75,11669.75
+ORD1242,2025-02-18,Mouse,Accessories,East,2.0,812.36,1624.71
+ORD1243,2025-05-28,Laptop,Electronics,South,4.0,54548.88,218195.52
+ORD1244,2025-12-26,Mouse,Accessories,North,4.0,906.31,3625.25
+ORD1245,2025-08-03,Headphones,Accessories,East,1.0,2404.97,2404.97
+ORD1246,2025-06-07,Tablet,Electronics,North,3.0,17457.79,52373.38
+ORD1247,2025-05-24,Laptop,Electronics,West,5.0,53654.99,268274.93
+ORD1248,2025-06-24,Tablet,Electronics,South,2.0,17258.56,34517.12
+ORD1249,2025-08-10,Mobile,Electronics,South,4.0,24905.44,99621.76
+ORD1250,2025-02-24,Tablet,Electronics,East,4.0,16854.94,67419.77
+ORD1251,2025-06-11,Tablet,Electronics,West,2.0,17174.68,34349.36
+ORD1252,2025-12-15,Laptop,Electronics,West,4.0,58737.68,234950.71
+ORD1253,2025-09-12,Laptop,Electronics,North,1.0,51941.69,51941.69
+ORD1254,2025-03-08,Printer,Office Equipment,East,1.0,12719.8,12719.8
+ORD1255,2025-10-18,Laptop,Electronics,West,4.0,52120.01,208480.04
+ORD1256,2025-06-14,Printer,Office Equipment,South,3.0,13110.36,39331.08
+ORD1257,2025-09-20,Keyboard,Accessories,North,2.0,1624.68,3249.36
+ORD1258,2025-02-05,Headphones,Accessories,North,5.0,2263.27,11316.33
+ORD1259,2025-10-30,Monitor,Electronics,North,2.0,16178.02,32356.03
+ORD1260,2025-07-14,Monitor,Electronics,East,3.0,14278.27,42834.81
+ORD1261,2025-10-20,Headphones,Accessories,South,4.0,2665.33,10661.31
+ORD1262,2025-12-21,Printer,Office Equipment,West,1.0,11846.7,11846.7
+ORD1263,2025-07-21,Mobile,Electronics,South,4.0,23200.57,92802.26
+ORD1264,2025-05-08,Printer,Office Equipment,West,3.0,12946.93,38840.78
+ORD1265,2025-01-14,Laptop,Electronics,North,2.0,49747.16,99494.32
+ORD1266,2025-12-25,Printer,Office Equipment,North,2.0,12320.35,24640.7
+ORD1267,2025-06-03,Mouse,Accessories,South,3.0,885.91,2657.72
+ORD1268,2025-10-20,Keyboard,Accessories,East,5.0,1868.84,9344.2
+ORD1269,2025-02-11,Mouse,Accessories,West,2.0,905.34,1810.68
+ORD1270,2025-06-02,Laptop,Electronics,South,2.0,55595.96,111191.92
+ORD1271,2025-12-28,Mobile,Electronics,South,4.0,23532.11,94128.43
+ORD1272,2025-05-14,Keyboard,Accessories,East,3.0,1944.01,5832.02
+ORD1273,2025-11-05,Printer,Office Equipment,East,2.0,12241.24,24482.48
+ORD1274,2025-07-09,Mobile,Electronics,South,5.0,26690.53,133452.67
+ORD1275,2025-12-29,Mouse,Accessories,North,2.0,839.93,1679.86
+ORD1276,2025-10-09,Tablet,Electronics,North,5.0,18371.35,91856.74
+ORD1277,2025-06-13,Keyboard,Accessories,North,3.0,1723.93,5171.79
+ORD1278,2025-02-24,Tablet,Electronics,East,3.0,19617.5,58852.51
+ORD1279,2025-09-07,Printer,Office Equipment,West,5.0,11961.01,59805.06
+ORD1280,2025-09-01,Headphones,Accessories,East,4.0,2331.01,9324.03
+ORD1281,2025-07-20,Laptop,Electronics,South,3.0,56065.27,168195.81
+ORD1282,2025-10-23,Mobile,Electronics,North,5.0,24221.92,121109.59
+ORD1283,2025-04-14,Laptop,Electronics,South,1.0,57254.18,57254.18
+ORD1284,2025-08-17,Laptop,Electronics,West,3.0,58510.13,175530.38
+ORD1285,2025-12-20,Monitor,Electronics,West,3.0,14316.44,42949.31
+ORD1286,2025-11-01,Tablet,Electronics,North,5.0,16529.7,82648.48
+ORD1287,2025-10-30,Laptop,Electronics,West,2.0,57096.16,114192.33
+ORD1288,2025-05-29,Mouse,Accessories,North,3.0,941.8,2825.4
+ORD1289,2025-07-17,Headphones,Accessories,West,5.0,2596.14,12980.69
+ORD1290,2025-05-23,Laptop,Electronics,East,2.0,54883.67,109767.35
+ORD1291,2025-02-16,Mobile,Electronics,West,1.0,27220.3,27220.3
+ORD1292,2025-03-27,Mobile,Electronics,South,1.0,23402.88,23402.88
+ORD1293,2025-06-25,Headphones,Accessories,West,5.0,2615.51,13077.56
+ORD1294,2025-03-23,Mobile,Electronics,East,3.0,27221.33,81664.0
+ORD1295,2025-04-13,Mouse,Accessories,North,4.0,962.02,3848.08
+ORD1296,2025-10-28,Mouse,Accessories,South,3.0,910.92,2732.77
+ORD1297,2025-07-02,Tablet,Electronics,East,5.0,18108.95,90544.77
+ORD1298,2025-07-29,Monitor,Electronics,North,1.0,15115.2,15115.2
+ORD1299,2025-11-07,Printer,Office Equipment,East,5.0,12278.07,61390.36
+ORD1300,2025-09-04,Mobile,Electronics,North,2.0,22606.35,45212.69
+ORD1026,2025-08-06,Mouse,Accessories,East,3.0,946.94,2840.82
+ORD1101,2025-10-07,Keyboard,Accessories,West,5.0,1678.66,8393.28
+ORD1176,2025-03-02,Laptop,Electronics,North,3.0,59629.6,178888.79
